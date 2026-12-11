@@ -1,0 +1,235 @@
+/* Feeder public storefront overrides (single-product page) */
+
+.storefront-shell {
+    max-width: 1080px;
+    margin: 0 auto;
+    padding: 12px 12px 0;
+}
+
+.storefront-shell .main-content {
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+    min-height: auto;
+}
+
+.storefront-header {
+    padding: 14px 18px;
+}
+
+.storefront-header .brand-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+}
+
+.storefront-header .brand-logo {
+    height: 36px;
+    width: auto;
+    display: block;
+}
+
+.storefront-header .brand-name {
+    font-size: 18px;
+    font-weight: 600;
+    color: #0f172a;
+    line-height: 1.2;
+}
+
+.storefront-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 6px 10px;
+    border-radius: 999px;
+    background: rgba(239, 73, 35, 0.08);
+    color: #ef4923;
+    font-size: 13px;
+    font-weight: 500;
+}
+
+.product-gallery .gallery-main {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    background: #f8fafc;
+}
+
+.product-gallery .gallery-thumbs {
+    display: flex;
+    flex-wrap: nowrap;
+    gap: 10px;
+    overflow-x: auto;
+    padding-bottom: 2px;
+    -webkit-overflow-scrolling: touch;
+}
+
+.product-gallery .gallery-thumbs .nav-link {
+    flex: 0 0 auto;
+    opacity: 0.7;
+    transition: opacity 0.2s ease, box-shadow 0.2s ease;
+}
+
+.product-gallery .gallery-thumbs .nav-link.active,
+.product-gallery .gallery-thumbs .nav-link:hover {
+    opacity: 1;
+    box-shadow: 0 0 0 2px #ef4923;
+    border-radius: 10px;
+}
+
+.product-gallery .gallery-thumbs img {
+    width: 72px;
+    height: 72px;
+    object-fit: cover;
+    display: block;
+}
+
+.product-meta-list li span:first-child {
+    min-width: 96px;
+}
+
+.product-highlights li {
+    margin-bottom: 8px;
+}
+
+.product-highlights li:last-child {
+    margin-bottom: 0;
+}
+
+.quantity-selector {
+    border-radius: 8px;
+    overflow: hidden;
+    border: 1px solid #e2e8f0;
+}
+
+.quantity-selector .plus-minus {
+    width: 42px;
+    height: 48px;
+    font-size: 20px;
+    border: none;
+    cursor: pointer;
+    color: #64748b;
+    background: transparent;
+}
+
+.quantity-selector .plus-minus:hover {
+    color: #ef4923;
+}
+
+.quantity-selector #count,
+.quantity-selector .quantity-value {
+    min-width: 44px;
+    height: 48px;
+    line-height: 48px;
+    text-align: center;
+    font-size: 16px;
+    font-weight: 500;
+    color: #334155;
+}
+
+.cod-order-card .form-label {
+    font-size: 14px;
+    font-weight: 500;
+    color: #475569;
+    margin-bottom: 6px;
+}
+
+.cod-order-card .form-control {
+    min-height: 48px;
+}
+
+.cod-order-card textarea.form-control {
+    min-height: 110px;
+    resize: vertical;
+}
+
+.cod-submit-btn {
+    min-height: 52px;
+    font-size: 16px;
+    font-weight: 600;
+    width: 100%;
+}
+
+.cod-submit-btn .btn-spinner {
+    width: 1.1rem;
+    height: 1.1rem;
+    border-width: 0.15em;
+}
+
+.order-totals-panel {
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    padding: 4px 14px;
+    background: #f8fafc;
+}
+
+.order-summary-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    padding: 10px 0;
+    border-bottom: 1px solid #e2e8f0;
+    margin-bottom: 0;
+}
+
+.order-summary-row:last-child {
+    border-bottom: 0;
+}
+
+.order-summary-total-row {
+    padding-top: 12px;
+}
+
+.cod-review-panel {
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    padding: 16px;
+    background: #fff;
+}
+
+.storefront-footer {
+    margin-top: 8px;
+}
+
+.storefront-footer p {
+    padding: 16px 12px;
+    margin: 0;
+}
+
+@media (min-width: 768px) {
+    .storefront-shell {
+        padding: 20px 20px 0;
+    }
+
+    .product-gallery .gallery-thumbs img {
+        width: 88px;
+        height: 88px;
+    }
+
+    .cod-submit-btn {
+        width: auto;
+        min-width: 240px;
+    }
+}
+
+@media (min-width: 992px) {
+    .storefront-shell {
+        padding: 24px 24px 0;
+    }
+
+    .product-gallery-col {
+        padding-right: 28px;
+    }
+}
+
+/* Keep gallery usable when sidebar-oriented template padding is present */
+@media (max-width: 575.98px) {
+    .product-details-content h1 {
+        font-size: 22px !important;
+    }
+
+    .product-price {
+        font-size: 22px !important;
+    }
+}
