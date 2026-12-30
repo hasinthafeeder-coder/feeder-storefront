@@ -1,6 +1,6 @@
 @extends('layouts.app')
 
-@section('title', 'Product unavailable | Feeder')
+@section('title', 'Product unavailable')
 
 @section('content')
     <div class="main-content-container overflow-hidden mb-3 mb-md-4">

@@ -9,14 +9,16 @@
     <link rel="stylesheet" href="{{ asset('assets/css/remixicon.css') }}">
     <link rel="stylesheet" href="{{ asset('assets/css/style.css') }}">
     <link rel="stylesheet" href="{{ asset('assets/css/storefront.css') }}">
-
-    <link rel="icon" type="image/png" href="{{ asset('assets/images/favicon.png') }}">
+    <link rel="stylesheet" href="{{ asset('assets/css/feeder-theme.css') }}">
 
     @php
         $brandName = trim((string) ($brandName ?? 'Feeder')) ?: 'Feeder';
     @endphp
 
-    <title>@yield('title', $brandName.' Storefront')</title>
+    @include('feeder::branding.head', [
+        'portalName' => \Feeder\Core\Support\Branding\PortalBrand::STOREFRONT,
+        'pageTitle' => trim($__env->yieldContent('title')) ?: ($brandName.' Storefront'),
+    ])
 </head>
 
 <body class="bg-body-bg storefront">

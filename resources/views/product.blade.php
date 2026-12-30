@@ -1,6 +1,6 @@
 @extends('layouts.app')
 
-@section('title', ($product['name'] ?? 'Product') . ' | ' . ($brandName ?? 'Feeder'))
+@section('title', $product['name'] ?? 'Product')
 
 @section('content')
     @php

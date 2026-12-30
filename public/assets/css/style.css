@@ -3942,8 +3942,8 @@ textarea.form-control.is-invalid {
 }
 .btn:hover {
     color: var(--bs-btn-hover-color);
-    background-color: #cc320f;
-    border-color: #cc320f;
+    background-color: var(--bs-btn-hover-bg);
+    border-color: var(--bs-btn-hover-border-color);
 }
 .btn-check + .btn:hover {
     color: var(--bs-btn-color);
@@ -3992,18 +3992,18 @@ fieldset:disabled .btn {
 }
 
 .btn-primary {
-    --bs-btn-color: #000;
+    --bs-btn-color: #fff;
     --bs-btn-bg: #ef4923;
     --bs-btn-border-color: #ef4923;
-    --bs-btn-hover-color: #000;
-    --bs-btn-hover-bg: rgb(51, 141.1, 244.8);
-    --bs-btn-hover-border-color: rgb(39, 134.4, 244.2);
-    --bs-btn-focus-shadow-rgb: 13, 103, 207;
-    --bs-btn-active-color: #000;
-    --bs-btn-active-bg: rgb(63, 147.8, 245.4);
-    --bs-btn-active-border-color: rgb(39, 134.4, 244.2);
+    --bs-btn-hover-color: #fff;
+    --bs-btn-hover-bg: #c73b1d;
+    --bs-btn-hover-border-color: #c73b1d;
+    --bs-btn-focus-shadow-rgb: 239, 73, 35;
+    --bs-btn-active-color: #fff;
+    --bs-btn-active-bg: #b9381c;
+    --bs-btn-active-border-color: #b9381c;
     --bs-btn-active-shadow: inset 0 3px 5px rgba(0, 0, 0, 0.125);
-    --bs-btn-disabled-color: #000;
+    --bs-btn-disabled-color: #fff;
     --bs-btn-disabled-bg: #ef4923;
     --bs-btn-disabled-border-color: #ef4923;
 }
@@ -4725,13 +4725,13 @@ fieldset:disabled .btn {
 .btn-outline-primary {
     --bs-btn-color: #ef4923;
     --bs-btn-border-color: #ef4923;
-    --bs-btn-hover-color: #000;
-    --bs-btn-hover-bg: #ef4923;
-    --bs-btn-hover-border-color: #ef4923;
+    --bs-btn-hover-color: #fff;
+    --bs-btn-hover-bg: #c73b1d;
+    --bs-btn-hover-border-color: #c73b1d;
     --bs-btn-focus-shadow-rgb: 239, 73, 35;
-    --bs-btn-active-color: #000;
-    --bs-btn-active-bg: #ef4923;
-    --bs-btn-active-border-color: #ef4923;
+    --bs-btn-active-color: #fff;
+    --bs-btn-active-bg: #b9381c;
+    --bs-btn-active-border-color: #b9381c;
     --bs-btn-active-shadow: inset 0 3px 5px rgba(0, 0, 0, 0.125);
     --bs-btn-disabled-color: #ef4923;
     --bs-btn-disabled-bg: transparent;
@@ -4810,13 +4810,13 @@ fieldset:disabled .btn {
 .btn-outline-danger {
     --bs-btn-color: #e74c3c;
     --bs-btn-border-color: #e74c3c;
-    --bs-btn-hover-color: #000;
-    --bs-btn-hover-bg: #e74c3c;
-    --bs-btn-hover-border-color: #e74c3c;
+    --bs-btn-hover-color: #fff;
+    --bs-btn-hover-bg: #c0392b;
+    --bs-btn-hover-border-color: #c0392b;
     --bs-btn-focus-shadow-rgb: 231, 76, 60;
-    --bs-btn-active-color: #000;
-    --bs-btn-active-bg: #e74c3c;
-    --bs-btn-active-border-color: #e74c3c;
+    --bs-btn-active-color: #fff;
+    --bs-btn-active-bg: #a93226;
+    --bs-btn-active-border-color: #a93226;
     --bs-btn-active-shadow: inset 0 3px 5px rgba(0, 0, 0, 0.125);
     --bs-btn-disabled-color: #e74c3c;
     --bs-btn-disabled-bg: transparent;
@@ -22285,7 +22285,7 @@ Dark Mode CSS
     margin-bottom: 0;
 }
 .default-table-area .table-responsive .table thead tr th {
-    background-color: #fde7e7;
+    background-color: #fde5e0;
     color: #475569;
     font-weight: 400;
     font-size: 16px;
@@ -23037,8 +23037,8 @@ Dark Mode CSS
 Dark Mode CSS
 ===================================================*/
 [data-theme="dark"] .default-table-area .table-responsive .table thead tr th {
-    background-color: #131920;
-    color: #fff;
+    background-color: #2a211f;
+    color: #f8fafc;
 }
 [data-theme="dark"] .default-table-area .table-responsive .table tbody tr td {
     border-color: rgba(255, 255, 255, 0.0901960784);
